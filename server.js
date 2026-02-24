@@ -16,8 +16,8 @@ const transporter = nodemailer.createTransport({
   port: 465,
   secure: true, // SSL
   auth: {
-    user: 'info@rebalance-experience.fun',
-    pass: 'Rebalance2026!'
+    user: '*****',
+    pass: '****'
   }
 });
 
@@ -64,3 +64,4 @@ Messaggio: ${messaggio || 'Nessuno'}
 app.listen(PORT, () => {
   console.log(`Server avviato su http://localhost:${PORT}`);
 });
+
